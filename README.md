@@ -1,4 +1,5 @@
 # STS2 Overlay Tool
+<img width="1922" height="1127" alt="8f012150154c92dd96624b6526066fe9" src="https://github.com/user-attachments/assets/9408055d-d9d5-4e5b-af56-9fb3ff2e719a" />
 
 STS2 Overlay Tool is an unofficial Slay the Spire 2 combat telemetry overlay.
 It has two parts:
