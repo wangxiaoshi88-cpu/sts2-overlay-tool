@@ -1,0 +1,11 @@
+{
+  "id": "Sts2OverlayExporter",
+  "name": "STS2 Overlay Exporter",
+  "author": "xiaos + Codex",
+  "description": "Exports read-only combat telemetry for a local transparent overlay.",
+  "version": "0.1.3",
+  "has_pck": false,
+  "has_dll": true,
+  "dependencies": [],
+  "affects_gameplay": false
+}

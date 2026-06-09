@@ -1,0 +1,29 @@
+# Build output
+bin/
+obj/
+**/bin/
+**/obj/
+
+# Local publish and release artifacts
+dist/
+*.zip
+*.7z
+*.nupkg
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
